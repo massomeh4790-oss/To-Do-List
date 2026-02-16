@@ -105,6 +105,9 @@ const init = function () {
       render(tasks);
     }
   });
-  console.log("WELCOME");
+  const newFeature = function () {
+    console.log("Welcome to the application");
+  };
+  newFeature();
 };
 init();
