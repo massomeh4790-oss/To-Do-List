@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="img/icons8-plan-puffy-filled-32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="./js/controller.js"></script>
+  </head>
+  <body>
+    <div class="todo-container">
+      <h1 class="h1">To-Do List</h1>
+      <div class="input-container">
+        <input type="text" id="task-input" placeholder="Add work to do..." />
+        <button class="addTask">Add</button>
+      </div>
+      <p class="p">Task List</p>
+      <ul id="taskList">
+        <!-- Task items will be inserted here -->
+        <!-- <ul id="taskList">
+          <li data-id="unique-id-123">
+            <div class="list">
+              <input type="checkbox" class="task-checkbox" id="task1" />
+              <label for="task1">wash dishes</label>
+            </div>
+            <div class="btn">
+              <button class="delete-button">Delete</button>
+            </div>
+          </li>
+        </ul> -->
+      </ul>
+      <p class="border-top">
+        Completed <span id="completedCount">0</span> | Uncompleted:
+        <span id="uncompletedCount">0</span>
+      </p>
+    </div>
+
+    <!-- Popup -->
+    <div class="popup hidden">
+      <div class="popup-content">
+        <span class="popup-close" id="popup-close">&times;</span>
+        <p id="popup-message"></p>
+      </div>
+    </div>
+  </body>
+</html>
